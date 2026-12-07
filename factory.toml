@@ -1,0 +1,20 @@
+repo = "fisherrjd/app-template"
+kind = "repo-change"
+toolchain = "default.nix"
+profile = "default"
+checks = [
+  "bun install --frozen-lockfile",
+  "bun run typecheck",
+  "bun run build",
+]
+shared = [
+  "package.json",
+  "bun.lock",
+  "bun.lockb",
+  "package-lock.json",
+  "pnpm-lock.yaml",
+  "yarn.lock",
+  "default.nix",
+  "vite.config.*",
+  "tsconfig*.json",
+]
